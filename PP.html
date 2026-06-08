@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahul Sen - Professional Web Developer Portfolio">
+  <title>Rahul Sen | Portfolio</title>
+
+  <link rel="stylesheet" href="style3.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">Rahul Sen</h1>
+
+    <nav id="navMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button onclick="toggleDarkMode()" class="btn">🌙</button>
+      <button onclick="toggleMenu()" class="menu-btn">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero reveal">
+    <img src="https://i.pravatar.cc/150?img=12" alt="Profile Photo" class="avatar">
+
+    <h2>Hi, I'm Rahul Sen</h2>
+
+    <p class="subtitle">
+      Frontend Developer | UI Designer | Problem Solver
+    </p>
+
+    <p>
+      I build modern, responsive and interactive web applications
+      with clean UI and great user experience.
+    </p>
+
+    <a href="#projects" class="cta">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section reveal">
+    <h2>About Me</h2>
+
+    <p>
+      I am passionate about frontend development, UI/UX design,
+      and building real-world projects using HTML, CSS,
+      JavaScript, and React. I enjoy turning ideas into clean
+      and functional web experiences.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section reveal">
+    <h2>Skills</h2>
+
+    <div class="grid">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">React</div>
+      <div class="card">UI/UX Design</div>
+      <div class="card">Git & GitHub</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section reveal">
+    <h2>Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <img
+          src="https://images.unsplash.com/photo-1656430986297-c9cb798798f4?w=600&auto=format&fit=crop&q=60"
+          alt="Weather App">
+
+        <h2>1. Weather App</h2>
+
+        <p>
+          Real-time weather updates using API.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJKIAx-C8SEGOJcSsytW90s3u8atpEU7r6rg&s"
+          alt="To-Do App">
+
+        <h2>2. To-Do App</h2>
+
+        <p>
+          Task management with clean UI.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <img
+          src="https://cdn.mos.cms.futurecdn.net/u8gNmUz5XeSXBvGuBXkKGd.jpg"
+          alt="Calculator">
+
+        <h2>3. Calculator</h2>
+
+        <p>
+          Simple and fast calculator app.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section reveal">
+    <h2>Contact</h2>
+
+    <p>📧 Email: rahulsen26@gmail.com</p>
+    <p>📞 Phone: +91 85654 78966</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Rahul Sen.</p>
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark");
+    }
+
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("active");
+    }
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    });
+
+    document
+      .querySelectorAll(".reveal")
+      .forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
+```
